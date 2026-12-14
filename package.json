@@ -26,10 +26,10 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
     "@types/node": "26.6.11",
-    "html-validate": "11.21.0",
+    "html-validate": "11.24.0",
     "typescript": "6.0.3"
   }
 }
