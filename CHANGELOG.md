@@ -3,6 +3,14 @@
 All notable changes to zenithboard.app. The site has no version number of its own: every commit on `main` is a
 release. Dates are the day the change went online.
 
+## 2026-12-14 — Three Dependabot alerts on css-what closed
+
+- `package.json`: an npm override pins `css-what` to 8.1.0, which fixes GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff and
+  the CSS injection alert (selectors that overflow the parser or the serialiser, raw delimiters re-emitted). It came in
+  through Astro → svgo 4.1.0 → css-what ^7, and no svgo release takes css-what 8 yet. 8.0 only made the package
+  ESM-only, which Node 22.23 and later load. Build-time only: nothing changes on the pages. Remove the override once
+  svgo depends on css-what 8.1 or later.
+
 ## 2026-11-17 — The visit counter may report
 
 - `public/_headers`: `connect-src` also allows `'self'`. Inserted by Cloudflare, the beacon sends its page views to the
