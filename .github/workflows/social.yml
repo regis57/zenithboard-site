@@ -1,0 +1,61 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The site's own notes on Bluesky (@zenithboard.bsky.social): the entries of social/calendar.json, each at its
+# time, once. docs/SOCIAL.md says how the calendar is written and how to stop it.
+#
+# By design: started by the clock or by hand only, never by a push or a pull request, so no code from outside
+# ever runs next to the secret; on main of this repository only; a read-only token; GitHub's own two actions,
+# pinned to a full commit SHA; what is typed into the form reaches the robot as environment variables, never as
+# part of a command; one run at a time. The robot itself (social/post.mjs) has no dependency.
+name: Social posts
+
+on:
+  schedule:
+    # Tuesdays, Thursdays and Saturdays, 17:20 UTC (18:20 in Paris in winter). GitHub often starts a schedule
+    # hours late: the robot posts an entry up to twenty hours after its time, and never twice.
+    - cron: "20 17 * * 2,4,6"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Say what would be posted, post nothing"
+        type: boolean
+        default: true
+      check_login:
+        description: "Only check that the Bluesky login works"
+        type: boolean
+        default: false
+      now:
+        description: "Pretend it is this time (2026-12-29T18:16:00+01:00); empty = now"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    name: Post what is due
+    if: github.repository == 'regis57/zenithboard-site' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+
+      - name: Post
+        env:
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          CHECK_LOGIN: ${{ github.event_name == 'workflow_dispatch' && inputs.check_login }}
+          NOW: ${{ inputs.now }}
+        run: node social/post.mjs

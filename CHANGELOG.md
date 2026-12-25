@@ -3,6 +3,33 @@
 All notable changes to zenithboard.app. The site has no version number of its own: every commit on `main` is a
 release. Dates are the day the change went online.
 
+## 2026-12-25 — A robot for the notes on Bluesky
+
+Nothing changes on the pages: `social/` is not built into the site.
+
+- `social/calendar.json`: nine notes for @zenithboard.bsky.social, from 29 December 2026 to 16 January 2027, the
+  owner's choice of the same day (*on y va*): six for the Shorts scheduled on YouTube on the same days (what the
+  networks give back, a Pi 3B is enough, ADS-B in 20 seconds, one MLAT client, the parts list, MLAT in 20 seconds)
+  and three that send to the site's pages (what the account is, where to put the antenna, what a receiver shares).
+- `social/post.mjs`: the robot. It posts an entry from its time and for twenty hours, once: it reads the account's
+  own posts first and never sends the same text twice; a Short's post waits until its video is public (YouTube's
+  oEmbed address, read on the real service the same day for a public Short and for a scheduled one). Links and
+  hashtags are marked up in UTF-8 bytes, the card's picture is uploaded with it. No dependency; https only; links
+  to zenithboard.app, YouTube and GitHub only, or the calendar does not validate.
+- `.github/workflows/social.yml` (*Social posts*): by the clock (Tuesdays, Thursdays, Saturdays, 17:20 UTC) or by
+  hand, with a dry run (the default by hand), a login check and a `now` to look at another day. Never started by a
+  push or a pull request; `main` of this repository only; read-only token; GitHub's own two actions pinned by SHA;
+  form inputs passed as environment variables; one run at a time.
+- The repository's first secret, `BLUESKY_APP_PASSWORD`, an app password made for this robot alone, pasted by the
+  owner into GitHub's encrypted settings. Until it exists the robot posts nothing. `docs/OPERATIONS.md` says where
+  it lives and how to rotate it.
+- `social/post.test.mjs`, 14 tests against a stand-in for Bluesky and YouTube (`npm run social:test`, in `npm test`
+  and in CI): the calendar itself, the byte positions, the twenty hours, posted once, found on a later page or on a
+  server that lists oldest first, nothing posted when the account cannot be read, the wait for the video, the
+  refusals, and no secret ever printed. **Not yet run against the real Bluesky**: the first run with the secret is
+  the test.
+- New page `docs/SOCIAL.md`; README, `docs/ARCHITECTURE.md` and `docs/OPERATIONS.md` say the robot exists and
+  where its secret is.
 ## 2026-12-25 — Six advisories on domutils closed
 
 - `package.json`: an npm override pins `css-select` to 7.0.0, which takes `domutils` 4.1.2 in place of 3.2.2 and closes

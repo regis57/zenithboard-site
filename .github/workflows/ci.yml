@@ -72,6 +72,9 @@ jobs:
       - name: Translations (missing = error, stale = warning)
         run: npm run i18n:check
 
+      - name: Bluesky robot (its calendar and its logic, against stand-ins; nothing is posted)
+        run: npm run social:test
+
       - name: Links (lychee)
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "short-rewards",
+    "at": "2026-12-29T18:15:00+01:00",
+    "text": "Share what your Pi hears and the flight trackers give something back: an Enterprise account at FlightAware, the Contributor plan at Flightradar24, a Business account at AirNav Radar, Premium on request at Plane Finder.\n\n20 seconds: https://youtube.com/shorts/ST24mGEI5IQ\n\n#ADSB #RaspberryPi #avgeek",
+    "wait_for": "https://youtube.com/shorts/ST24mGEI5IQ",
+    "card": {
+      "uri": "https://youtube.com/shorts/ST24mGEI5IQ",
+      "title": "What flight trackers give you back for your ADS-B data",
+      "description": "What each network says it offers people who share what their receiver hears. 20 seconds.",
+      "thumb": "social/img/short-rewards.jpg"
+    }
+  },
+  {
+    "id": "note-what-this-is",
+    "at": "2026-12-31T18:15:00+01:00",
+    "text": "What this account is: a Raspberry Pi in Moselle, France, listening to aircraft on 1090 MHz. Each post is an aircraft that crossed its sky, drawn as the flight board it shows on an old tablet.\n\nThe program is free and open source: https://zenithboard.app/zenithboard/\n\n#ADSB #RaspberryPi",
+    "card": {
+      "uri": "https://zenithboard.app/zenithboard/",
+      "title": "ZenithBoard",
+      "description": "The wall of dots or the airport split-flap board on an old tablet, the web console, the posts on Bluesky. Free, open, one menu to install it all.",
+      "thumb": "public/img/og.png"
+    }
+  },
+  {
+    "id": "short-pi3b",
+    "at": "2027-01-02T18:15:00+01:00",
+    "text": "You don't need a Raspberry Pi 5 for ADS-B. Measured on our Pi 3B with 1 GB: the decoder, five networks, MLAT, the wall, Bluesky and Telegram all running, and 436 MB of 905 still free.\n\nRange comes from the antenna, not the board. https://youtube.com/shorts/3JIXMBdtBhM\n\n#RaspberryPi #ADSB",
+    "wait_for": "https://youtube.com/shorts/3JIXMBdtBhM",
+    "card": {
+      "uri": "https://youtube.com/shorts/3JIXMBdtBhM",
+      "title": "You don't need a Raspberry Pi 5 for ADS-B: a Pi 3B does it all",
+      "description": "436 MB of 905 MB still available with everything running, measured on the project's own Pi 3B. 20 seconds.",
+      "thumb": "social/img/short-pi3b.jpg"
+    }
+  },
+  {
+    "id": "short-adsb",
+    "at": "2027-01-05T18:15:00+01:00",
+    "text": "That plane above you is talking. Twice a second, on 1090 MHz: who it is, where it is, how high, how fast. Not encrypted. Anyone with a small radio can listen.\n\nADS-B in 20 seconds: https://youtube.com/shorts/08ZiwzAntIU\n\n#ADSB #avgeek #RTLSDR",
+    "wait_for": "https://youtube.com/shorts/08ZiwzAntIU",
+    "card": {
+      "uri": "https://youtube.com/shorts/08ZiwzAntIU",
+      "title": "What is ADS-B? The signal every airliner sends, in 20 seconds",
+      "description": "Who it is, where it is, how high, how fast: broadcast in the open on 1090 MHz.",
+      "thumb": "social/img/short-adsb.jpg"
+    }
+  },
+  {
+    "id": "note-antenna",
+    "at": "2027-01-07T18:15:00+01:00",
+    "text": "Where to put an ADS-B antenna: the signal travels in a straight line, so it wants the sky, not the room. A window is the minimum, a roof is best. Two metres higher often beats a more expensive radio stick.\n\nhttps://zenithboard.app/build/\n\n#ADSB #RTLSDR",
+    "card": {
+      "uri": "https://zenithboard.app/build/",
+      "title": "Build a receiver",
+      "description": "A Raspberry Pi, a USB radio stick, an antenna: the parts list with prices, where to put the antenna, and the software in one command.",
+      "thumb": "public/img/og.png"
+    }
+  },
+  {
+    "id": "short-onemlat",
+    "at": "2027-01-09T18:15:00+01:00",
+    "text": "Feeding five flight trackers from one Raspberry Pi? Run one MLAT client, not five: five at once is too much for a Pi.\n\nZenithBoard keeps it at one, and one command shows the count. https://youtube.com/shorts/1wsZzgDzjLI\n\n#ADSB #MLAT #RaspberryPi",
+    "wait_for": "https://youtube.com/shorts/1wsZzgDzjLI",
+    "card": {
+      "uri": "https://youtube.com/shorts/1wsZzgDzjLI",
+      "title": "Feeding 5 flight trackers? Run only one MLAT client on your Pi",
+      "description": "Each network can run its own MLAT client; five at once is too much for a Raspberry Pi. 20 seconds.",
+      "thumb": "social/img/short-onemlat.jpg"
+    }
+  },
+  {
+    "id": "short-parts",
+    "at": "2027-01-12T18:15:00+01:00",
+    "text": "A plane tracker of your own for about 60 to 120 €, once: a Raspberry Pi, a USB radio stick, a 1090 MHz antenna, an SD card, a power supply. You may already own three of them.\n\nThe list: https://zenithboard.app/build/\nhttps://youtube.com/shorts/SKeoYbFey68\n\n#RaspberryPi #RTLSDR #ADSB",
+    "wait_for": "https://youtube.com/shorts/SKeoYbFey68",
+    "card": {
+      "uri": "https://youtube.com/shorts/SKeoYbFey68",
+      "title": "Build your own plane tracker for 60–120 €: the 5 parts",
+      "description": "A Raspberry Pi, a USB radio stick, an antenna, an SD card, a power supply. No subscription. 20 seconds.",
+      "thumb": "social/img/short-parts.jpg"
+    }
+  },
+  {
+    "id": "note-what-you-share",
+    "at": "2027-01-14T18:15:00+01:00",
+    "text": "What a receiver shares with a flight tracker: the messages aircraft broadcast in the open, when each one arrived, and where the antenna is. Nothing from your home network. And a feeder you turn off stops sharing.\n\nhttps://zenithboard.app/join/\n\n#ADSB #avgeek",
+    "card": {
+      "uri": "https://zenithboard.app/join/",
+      "title": "Join the community",
+      "description": "Five networks will take what your receiver hears, and give something back. What you give, what you get, and what stays at home.",
+      "thumb": "public/img/og.png"
+    }
+  },
+  {
+    "id": "short-mlat",
+    "at": "2027-01-16T18:15:00+01:00",
+    "text": "Some planes send no position. Four receivers hear the same message a few microseconds apart, and those four arrival times give one position. That is MLAT, and your receiver can be one of the four.\n\nhttps://youtube.com/shorts/9kiQTjBMR_4\n\n#ADSB #MLAT #avgeek",
+    "wait_for": "https://youtube.com/shorts/9kiQTjBMR_4",
+    "card": {
+      "uri": "https://youtube.com/shorts/9kiQTjBMR_4",
+      "title": "MLAT: how 4 receivers find a plane that sends no position",
+      "description": "Four arrival times, one position. Your receiver can be one of the four. 20 seconds.",
+      "thumb": "social/img/short-mlat.jpg"
+    }
+  }
+]
