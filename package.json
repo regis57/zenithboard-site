@@ -19,10 +19,12 @@
     "placeholders:check": "node tools/placeholders-check.mjs dist",
     "logos": "node tools/make-logos.mjs && node tools/make-mlat.mjs && node tools/make-figures.mjs",
     "test:e2e": "playwright test",
-    "test": "npm run build && npm run check && npm run lint:html && npm run csp:check && npm run placeholders:check && npm run i18n:check && npm run test:e2e"
+    "social:test": "node --test social/post.test.mjs",
+    "social:list": "node social/post.mjs --list",
+    "test": "npm run build && npm run check && npm run lint:html && npm run csp:check && npm run placeholders:check && npm run i18n:check && npm run social:test && npm run test:e2e"
   },
   "dependencies": {
-    "astro": "7.4.13"
+    "astro": "7.5.0"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
@@ -33,6 +35,7 @@
     "typescript": "6.0.3"
   },
   "overrides": {
+    "css-select": "7.0.0",
     "css-what": "8.1.0"
   }
 }

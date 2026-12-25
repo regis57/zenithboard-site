@@ -94,6 +94,10 @@ npm test           # build, types, HTML, CSP, placeholders, translations, every 
 
 `npm test` needs Chromium once: `npx playwright install --with-deps chromium`.
 
+Beside the site, `social/` holds the calendar of the notes posted on
+[Bluesky](https://bsky.app/profile/zenithboard.bsky.social) and the robot that posts them
+(`npm run social:list`, `npm run social:test`); it is not built into the site. See [docs/SOCIAL.md](docs/SOCIAL.md).
+
 ## Stack
 
 Astro (static output, native i18n routing, content collections with a strict schema), Markdown and YAML, one CSS
@@ -109,7 +113,9 @@ with scripts and styles from the site itself only, no inline code; HSTS two year
 CORP; `Permissions-Policy` off for camera, microphone, geolocation, USB, payment. Public repository with branch
 rules, secret scanning and push protection; actions pinned by commit SHA; read-only workflow token; exact
 dependency versions, `npm ci`, install scripts disabled, `npm audit` and gitleaks on every push; Dependabot
-weekly with a 14-day cooldown. Measured at go-live: see [docs/OPERATIONS.md](docs/OPERATIONS.md).
+weekly with a 14-day cooldown. Measured at go-live: see [docs/OPERATIONS.md](docs/OPERATIONS.md). The one secret
+is the Bluesky app password of the notes' robot, in GitHub's encrypted settings; its workflow starts by the clock
+or by hand only, never from a pull request ([docs/SOCIAL.md](docs/SOCIAL.md)).
 
 ## Licences
 

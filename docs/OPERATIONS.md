@@ -71,10 +71,20 @@ batch of edits, a Claude Code session with the repository open: "every page whos
 translation: translate the change into that language, keep the front matter, bump `updated`". Then `npm test`,
 one commit.
 
-## If a secret ever exists
+## The one secret
 
-There is none today. If one is ever needed (it should not be), it lives in the service that needs it
-(Cloudflare's or GitHub's encrypted settings), never in the repository, and its rotation date goes here.
+The site itself has none. The robot that posts the site's notes on Bluesky ([docs/SOCIAL.md](SOCIAL.md)) needs
+one: `BLUESKY_APP_PASSWORD`, an app password of the Bluesky account made for this robot alone. It lives in
+GitHub's encrypted settings (Settings → Secrets and variables → Actions), pasted there by the owner, and nowhere
+else: not in the repository, not in a log. To rotate it: revoke it in Bluesky (Settings → Privacy and security →
+App passwords), make a new one, paste it over the old secret, then run *Social posts* with `check_login` ticked.
+
+| Secret | Made | Rotated |
+|---|---|---|
+| `BLUESKY_APP_PASSWORD` | not yet: the robot posts nothing until it exists | |
+
+Any other secret, if one is ever needed (it should not be), follows the same rule: in the service that needs it,
+never in the repository, and its date in this table.
 
 ## Measurements log
 

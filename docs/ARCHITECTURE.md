@@ -25,6 +25,13 @@ only source of truth and GitHub is the only place anyone signs in.
                               Visitors: static pages, no cookie, one third party (Cloudflare visit counter)
 ```
 
+## Beside the site: the notes on Bluesky
+
+`social/` is not part of the site: it is not built, not served, and no page depends on it. It holds a calendar
+of posts and the small robot that sends each one to @zenithboard.bsky.social at its time, run by the workflow
+*Social posts* by the clock or by hand. Its one secret is in GitHub's encrypted settings. See
+[docs/SOCIAL.md](SOCIAL.md).
+
 ## Content
 
 - One Markdown file per page and per language, `src/content/pages/<lang>/<page>.md`, with a front matter the
