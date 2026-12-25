@@ -93,5 +93,6 @@ Why a public repository can hold it safely:
 
 The logic is covered by `social/post.test.mjs` against stand-ins: a green run proves the logic, never the real
 services. Read on the real services on 25 December 2026: YouTube's oEmbed answers 200 with the title for a
-public Short (the `/shorts/` address included) and refuses a scheduled one. **Not yet run against the real
-Bluesky**: the first run with the secret in place is the test, starting with `check_login`.
+public Short (the `/shorts/` address included) and refuses a scheduled one. The login was checked on the real
+Bluesky the same evening, with the secret in place (`check_login` on `main`: *Login works*, nothing posted).
+**No post has been sent yet**: the first note of the calendar, on 26 December 2026, is that test.
