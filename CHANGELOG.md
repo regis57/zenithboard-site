@@ -3,6 +3,18 @@
 All notable changes to zenithboard.app. The site has no version number of its own: every commit on `main` is a
 release. Dates are the day the change went online.
 
+## 2026-12-25 — Six advisories on domutils closed
+
+- `package.json`: an npm override pins `css-select` to 7.0.0, which takes `domutils` 4.1.2 in place of 3.2.2 and closes
+  the six advisories published on domutils 4.0.2 and earlier (GHSA-42h4-gpjh-8xhf, GHSA-qx47-vpjg-465w,
+  GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj, GHSA-pvqx-4ghw-x6gp, GHSA-67qx-9g9r-35qr: deeply nested documents that
+  overflow the stack or take quadratic time). It came in through Astro → svgo 4.1.0 → css-select ^6 → domutils ^3, and
+  no svgo release takes css-select 7 yet; Dependabot's own attempt of 24 December failed. `npm audit
+  --audit-level=high`, red on every run since the advisories, passes again (one moderate note on semver remains).
+  Build-time only: the built site is byte for byte the same with and without the override (the same hash over
+  `dist/`), and svgo's selector plug-ins were run against css-select 7. Remove the override once svgo depends on
+  css-select 7 or later.
+
 ## 2026-12-14 — Three Dependabot alerts on css-what closed
 
 - `package.json`: an npm override pins `css-what` to 8.1.0, which fixes GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff and
