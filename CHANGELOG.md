@@ -3,6 +3,22 @@
 All notable changes to zenithboard.app. The site has no version number of its own: every commit on `main` is a
 release. Dates are the day the change went online.
 
+## 2026-12-25 — Three notes for the real wall
+
+Nothing changes on the pages: `social/` is not built into the site.
+
+- `social/calendar.json`: three more notes, twelve in all, for the three Shorts cut from the owner's screen
+  recording of the wall of 25 December 2026 (the split-flap board, the dot matrix with its two flags, the settings
+  changing on the wall): 26 December 2026, then 19 and 23 January 2027, at 18:15 in Paris, the owner's choice of
+  the same day (*oui fait ce que tu proposes*). Each waits for its video, scheduled on YouTube at 18:00 the same
+  day, to be public.
+- `social/img/short-real-flap.jpg`, `short-real-dots.jpg`, `short-real-settings.jpg`: their card pictures, cut
+  from the Shorts. The Planespotters photo the wall shows is in none of them, nor in the Shorts: its terms ask
+  that it be shown only by the screen that fetches it.
+- `docs/SOCIAL.md`: the robot's login was checked on the real Bluesky on 25 December 2026, once the owner had
+  pasted the secret (*Login works*, nothing posted). No post has been sent yet: the note of 26 December is the
+  first.
+
 ## 2026-12-25 — A robot for the notes on Bluesky
 
 Nothing changes on the pages: `social/` is not built into the site.
@@ -30,6 +46,7 @@ Nothing changes on the pages: `social/` is not built into the site.
   the test.
 - New page `docs/SOCIAL.md`; README, `docs/ARCHITECTURE.md` and `docs/OPERATIONS.md` say the robot exists and
   where its secret is.
+
 ## 2026-12-25 — Six advisories on domutils closed
 
 - `package.json`: an npm override pins `css-select` to 7.0.0, which takes `domutils` 4.1.2 in place of 3.2.2 and closes

@@ -1,5 +1,17 @@
 [
   {
+    "id": "short-real-flap",
+    "at": "2026-12-26T18:15:00+01:00",
+    "text": "The real wall, in real time: every aircraft our Raspberry Pi hears flips onto an airport split-flap board. Flight, registration, type, altitude, speed, route.\n\n20 seconds: https://youtube.com/shorts/hw3_96pccaQ\n\n#ADSB #RaspberryPi #avgeek",
+    "wait_for": "https://youtube.com/shorts/hw3_96pccaQ",
+    "card": {
+      "uri": "https://youtube.com/shorts/hw3_96pccaQ",
+      "title": "The real wall: a split-flap flight board fed by a Raspberry Pi",
+      "description": "The wall itself, recorded live on 25 December 2026 and shown in real time. 20 seconds.",
+      "thumb": "social/img/short-real-flap.jpg"
+    }
+  },
+  {
     "id": "short-rewards",
     "at": "2026-12-29T18:15:00+01:00",
     "text": "Share what your Pi hears and the flight trackers give something back: an Enterprise account at FlightAware, the Contributor plan at Flightradar24, a Business account at AirNav Radar, Premium on request at Plane Finder.\n\n20 seconds: https://youtube.com/shorts/ST24mGEI5IQ\n\n#ADSB #RaspberryPi #avgeek",
@@ -102,6 +114,30 @@
       "title": "MLAT: how 4 receivers find a plane that sends no position",
       "description": "Four arrival times, one position. Your receiver can be one of the four. 20 seconds.",
       "thumb": "social/img/short-mlat.jpg"
+    }
+  },
+  {
+    "id": "short-real-dots",
+    "at": "2027-01-19T18:15:00+01:00",
+    "text": "The same wall in dot-matrix. Two small flags beside each aircraft: where it is registered, and where it was built. A Dutch 737: the Netherlands, then the United States.\n\nhttps://youtube.com/shorts/Jy7qLsk66Ds\n\n#ADSB #avgeek #RaspberryPi",
+    "wait_for": "https://youtube.com/shorts/Jy7qLsk66Ds",
+    "card": {
+      "uri": "https://youtube.com/shorts/Jy7qLsk66Ds",
+      "title": "The same flight wall in dot-matrix: two flags for every aircraft",
+      "description": "Where each aircraft is registered and where it was built, in the same dots as the rest. 20 seconds.",
+      "thumb": "social/img/short-real-dots.jpg"
+    }
+  },
+  {
+    "id": "short-real-settings",
+    "at": "2027-01-23T18:15:00+01:00",
+    "text": "One wall, your way: five colours, split-flap or dot-matrix, kilometres or nautical miles. A gear in the corner of the screen changes it, for that screen only.\n\nhttps://youtube.com/shorts/r_xmJ6AdihA\n\n#ADSB #RaspberryPi",
+    "wait_for": "https://youtube.com/shorts/r_xmJ6AdihA",
+    "card": {
+      "uri": "https://youtube.com/shorts/r_xmJ6AdihA",
+      "title": "One flight wall, your way: 5 colours, split-flap or dot-matrix",
+      "description": "Colour, units and look, changed from a gear in the corner of the wall itself.",
+      "thumb": "social/img/short-real-settings.jpg"
     }
   }
 ]
