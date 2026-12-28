@@ -21,7 +21,8 @@
     "test:e2e": "playwright test",
     "social:test": "node --test social/post.test.mjs",
     "social:list": "node social/post.mjs --list",
-    "test": "npm run build && npm run check && npm run lint:html && npm run csp:check && npm run placeholders:check && npm run i18n:check && npm run social:test && npm run test:e2e"
+    "pr:test": "node --test tools/pr-footer.test.mjs",
+    "test": "npm run build && npm run check && npm run lint:html && npm run csp:check && npm run placeholders:check && npm run i18n:check && npm run social:test && npm run pr:test && npm run test:e2e"
   },
   "dependencies": {
     "astro": "7.5.0"
