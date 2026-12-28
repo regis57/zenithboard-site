@@ -30,9 +30,9 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/node": "26.6.11",
-    "html-validate": "11.27.0",
+    "html-validate": "11.29.0",
     "typescript": "6.0.3"
   },
   "overrides": {
