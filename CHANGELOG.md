@@ -3,6 +3,14 @@
 All notable changes to zenithboard.app. The site has no version number of its own: every commit on `main` is a
 release. Dates are the day the change went online.
 
+## 2026-12-28 — Pull requests without a tool's signature
+
+Nothing changes on the pages.
+
+- `.github/workflows/pr-description.yml` and `tools/pr-footer.mjs`: the signature the tool that opens a pull request
+  pastes under its description is taken off when the pull request is opened or edited, and from older ones on demand.
+  The script always comes from `main`, reads the description as data and changes nothing but that text.
+
 ## 2026-12-25 — Three notes for the real wall
 
 Nothing changes on the pages: `social/` is not built into the site.
